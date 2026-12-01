@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-24",
+  "updated": "2026-12-01",
   "areas": {
     "CV": "Computer Vision",
     "ML": "Machine Learning",
@@ -228,16 +228,21 @@
       "date": "Aug 8 – 12, 2027",
       "place": "Anaheim, USA",
       "status": "confirmed",
-      "note": "Technical Papers: submission form & conflicts Jan 21, paper Jan 28, upload Jan 29 (22:00 UTC). Review/rebuttal and decision dates not posted yet.",
+      "note": "Technical Papers: submission form Jan 21, paper Jan 28, upload & conflicts Jan 29 (22:00 UTC). Rebuttal max 1,000 words. Revised paper May 4; final version May 11, 2027.",
       "abstract_deadline": "2027-01-21 22:00",
       "paper": {
         "system": "Linklings",
         "submit": "https://ssl.linklings.net/conferences/siggraph/",
-        "pages": "Journal: no limit; Conference: 7 + refs (+2 figure-only pages)",
+        "pages": "Journal: no limit; Conference: 9 + refs (10 camera-ready)",
         "review": "double-blind",
-        "edition": 2026,
-        "source": "https://s2026.siggraph.org/program/technical-papers/"
-      }
+        "edition": 2027,
+        "source": "https://s2027.siggraph.org/program/technical-papers/"
+      },
+      "rebuttal": [
+        "2027-03-08",
+        "2027-03-15 22:00"
+      ],
+      "decision": "2027-04-05"
     },
     {
       "id": "icip27",
