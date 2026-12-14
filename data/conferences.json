@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01",
+  "updated": "2026-12-14",
   "areas": {
     "CV": "Computer Vision",
     "ML": "Machine Learning",
@@ -1112,18 +1112,25 @@
       ],
       "ccf": "A",
       "link": "https://kdd2027.kdd.org/research-track-call-for-papers/",
-      "abstract_deadline": "2027-01-31 23:59",
-      "deadline": "2027-02-07 23:59",
+      "abstract_deadline": "2027-01-18 23:59",
+      "deadline": "2027-01-25 23:59",
       "timezone": "AoE",
       "date": "Aug 1 – 5, 2027",
       "place": "San Jose, USA",
-      "status": "estimated",
+      "status": "confirmed",
       "rebuttal": [
-        "2027-04-03",
-        "2027-04-16"
+        "2027-03-22",
+        "2027-04-04"
       ],
-      "decision": "2027-05-15",
-      "note": "The official CFP confirms a February 2027 second cycle but not the exact dates. Projected from KDD 2026 Cycle 2 (abstract Feb 1, paper Feb 8, rebuttal Apr 4–17, notification May 16)."
+      "decision": "2027-05-03",
+      "note": "Official Research Track CFP: abstract Jan 18, paper Jan 25 (AoE); rebuttal Mar 22 – Apr 4; notification May 3; camera-ready May 17.",
+      "paper": {
+        "system": "OpenReview",
+        "pages": "8 + refs, appendix unlimited",
+        "review": "double-blind",
+        "edition": 2027,
+        "source": "https://kdd2027.kdd.org/research-track-call-for-papers/"
+      }
     },
     {
       "id": "chi27",
@@ -1693,13 +1700,13 @@
       "timezone": "PST",
       "date": "Sep 27 – Oct 1, 2027",
       "place": "Auckland, New Zealand",
-      "status": "estimated",
+      "status": "confirmed",
       "rebuttal": [
         "2027-05-07",
         "2027-05-13"
       ],
       "decision": "2027-06-11",
-      "note": "Venue and dates are official (NZ International Convention Centre, Auckland); paper deadline TBA. Projected from MICCAI 2026 (abstract Feb 12, paper Feb 26, rebuttal May 8–14, decisions Jun 12).",
+      "note": "Venue and dates are official (NZ International Convention Centre, Auckland). Official CFP: abstract/reviewer sign-up Feb 11, paper Feb 25, 23:59 PST; platform opens Jan 4. Rebuttal and decision dates projected from MICCAI 2026 (rebuttal May 8–14, decisions Jun 12).",
       "paper": {
         "system": "CMT",
         "pages": "8 + 2 refs",
@@ -2387,19 +2394,19 @@
         "HCI"
       ],
       "ccf": "A",
-      "link": "https://uist.acm.org/",
-      "abstract_deadline": "2027-03-23 23:59",
-      "deadline": "2027-03-30 23:59",
+      "link": "https://uist.acm.org/2027/",
+      "abstract_deadline": "2027-03-31 23:59",
+      "deadline": "2027-04-07 23:59",
       "timezone": "AoE",
-      "date": "Oct/Nov 2027 (TBA)",
-      "place": "TBA",
+      "date": "Oct 26 – 29, 2027",
+      "place": "Vienna, Austria",
       "status": "estimated",
       "rebuttal": [
         "2027-05-27",
         "2027-06-04"
       ],
       "decision": "2027-06-26",
-      "note": "Projected from UIST 2026 (abstract Mar 24, paper Mar 31, reviews May 28, rebuttal due Jun 5, decisions Jun 27, final acceptance Aug 7).",
+      "note": "uist.acm.org/2027 lists abstract Mar 31, paper Apr 7, supplementary Apr 9 (AoE assumed; the site could not be opened to confirm the time zone, so kept estimated). Rebuttal and decision projected from UIST 2026.",
       "paper": {
         "system": "PCS",
         "submit": "https://new.precisionconference.com/submissions",
@@ -2409,7 +2416,8 @@
         "rate_url": "https://uist.acm.org/2026/announcements/",
         "edition": 2026,
         "source": "https://uist.acm.org/2026/cfp/"
-      }
+      },
+      "supplementary_deadline": "2027-04-09 23:59"
     },
     {
       "id": "vis27",
