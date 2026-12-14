@@ -3196,6 +3196,42 @@
     "scene_prompt_used": "London along the Thames from the South Bank: the Houses of Parliament with Big Ben's Elizabeth Tower, Westminster Bridge with a red double-decker bus, the London Eye on the right",
     "depth": "assets/scenes/uk/depth.webp?v=99eb97d0"
   },
+  "Vienna": {
+    "photos": [
+      {
+        "src": "https://images.unsplash.com/photo-1734156500625-2f2e212f0a91?ixid=M3wxMTE1OTYyfDB8MXxzZWFyY2h8OXx8Vmllbm5hJTIwY2l0eXNjYXBlJTIwc3RyZWV0fGVufDF8MHx8fDE3OTcyMzM0MzV8MA&ixlib=rb-4.1.0&w=1600&q=70&fit=max&auto=format",
+        "color": "#8c8c8c",
+        "alt": "A group of people walking across a street",
+        "photographer": "Joshi Milestoner",
+        "photographer_url": "https://unsplash.com/@joshimilestoner?utm_source=conf_ddl&utm_medium=referral",
+        "photo_url": "https://unsplash.com/photos/a-group-of-people-walking-across-a-street-TdB_OhIGtXI?utm_source=conf_ddl&utm_medium=referral"
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1734156500597-29cf734a13a1?ixid=M3wxMTE1OTYyfDB8MXxzZWFyY2h8MTB8fFZpZW5uYSUyMGNpdHlzY2FwZSUyMHN0cmVldHxlbnwxfDB8fHwxNzk3MjMzNDM1fDA&ixlib=rb-4.1.0&w=1600&q=70&fit=max&auto=format",
+        "color": "#262626",
+        "alt": "A yellow double decker bus driving down a street",
+        "photographer": "Joshi Milestoner",
+        "photographer_url": "https://unsplash.com/@joshimilestoner?utm_source=conf_ddl&utm_medium=referral",
+        "photo_url": "https://unsplash.com/photos/a-yellow-double-decker-bus-driving-down-a-street-qGS1kF3kzpw?utm_source=conf_ddl&utm_medium=referral"
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1734156503487-f4fbb1d3976b?ixid=M3wxMTE1OTYyfDB8MXxzZWFyY2h8MTJ8fFZpZW5uYSUyMGNpdHlzY2FwZSUyMHN0cmVldHxlbnwxfDB8fHwxNzk3MjMzNDM1fDA&ixlib=rb-4.1.0&w=1600&q=70&fit=max&auto=format",
+        "color": "#8c8c8c",
+        "alt": "A group of people walking down a street next to tall buildings",
+        "photographer": "Joshi Milestoner",
+        "photographer_url": "https://unsplash.com/@joshimilestoner?utm_source=conf_ddl&utm_medium=referral",
+        "photo_url": "https://unsplash.com/photos/a-group-of-people-walking-down-a-street-next-to-tall-buildings-gyUDqcvRGvw?utm_source=conf_ddl&utm_medium=referral"
+      },
+      {
+        "src": "https://images.unsplash.com/photo-1734156503388-ff341e726fc8?ixid=M3wxMTE1OTYyfDB8MXxzZWFyY2h8MTR8fFZpZW5uYSUyMGNpdHlzY2FwZSUyMHN0cmVldHxlbnwxfDB8fHwxNzk3MjMzNDM1fDA&ixlib=rb-4.1.0&w=1600&q=70&fit=max&auto=format",
+        "color": "#595959",
+        "alt": "A city street filled with lots of traffic",
+        "photographer": "Joshi Milestoner",
+        "photographer_url": "https://unsplash.com/@joshimilestoner?utm_source=conf_ddl&utm_medium=referral",
+        "photo_url": "https://unsplash.com/photos/a-city-street-filled-with-lots-of-traffic-gQJS--WMuPo?utm_source=conf_ddl&utm_medium=referral"
+      }
+    ]
+  },
   "Xiamen": {
     "src": "https://images.unsplash.com/photo-1709229919646-3699ead369b5?ixid=M3wxMTE1OTYyfDB8MXxzZWFyY2h8MXx8WGlhbWVuJTIwY2l0eXNjYXBlfGVufDF8MHx8fDE3OTMxODE3MTJ8MA&ixlib=rb-4.1.0&w=1920&q=80&fit=max&auto=format",
     "color": "#d9d9d9",
